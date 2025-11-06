@@ -1,3 +1,4 @@
+/*
 package in.rgukt.r081247.java.version.java23;
 
 import java.util.concurrent.Callable;
@@ -9,9 +10,9 @@ public class ScopedValueExample {
     private static ScopedValue<String> KEY2 = ScopedValue.newInstance();
 
     public static void main(String[] args) {
-       // example1();
-        // example2();
-        example3();
+       //example1();
+       //example2();
+       example3();
 
     }
 
@@ -63,3 +64,4 @@ public class ScopedValueExample {
 
 
 }
+*/

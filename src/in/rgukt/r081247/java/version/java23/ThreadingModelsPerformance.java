@@ -1,3 +1,4 @@
+/*
 package in.rgukt.r081247.java.version.java23;
 
 import java.io.IOException;
@@ -18,7 +19,10 @@ class ThreadingModelsPerformance {
     public static ExecutorService es4 = Executors.newVirtualThreadPerTaskExecutor();
 
     public static void main(String[] args) throws InterruptedException, ExecutionException {
-        /*long start = System.currentTimeMillis();
+
+        */
+/*
+        long start = System.currentTimeMillis();
         List<Future<Integer>> list = new ArrayList<>();
         for(int i = 1; i < 101; i++) {
             int j = i;
@@ -27,23 +31,36 @@ class ThreadingModelsPerformance {
         for(Future<Integer> f: list) {
            f.get();
         }
-        System.out.println((System.currentTimeMillis() - start) + " ms");*/
+        System.out.println((System.currentTimeMillis() - start) + " ms");
+        *//*
 
+
+        */
+/*
         long start = System.currentTimeMillis();
         List<CompletableFuture<Integer>> list = new ArrayList<>();
         for(int i = 1; i < 101; i++)
             list.add(completableFutureSync(i));
         CompletableFuture.allOf(list.toArray(new CompletableFuture<?>[0])).join();
         System.out.println((System.currentTimeMillis() - start)+ " ms");
+         *//*
 
-        /*long start = System.currentTimeMillis();
+
+        */
+/*
+        long start = System.currentTimeMillis();
         List<CompletableFuture<Void>> list = new ArrayList<>();
         for (int i = 1; i < 101; i++)
             list.add(completableFutureAsync(i));
         CompletableFuture.allOf(list.toArray(new CompletableFuture<?>[0])).join();
-        System.out.println((System.currentTimeMillis() - start) + " ms");*/
+        System.out.println((System.currentTimeMillis() - start) + " ms");
+         *//*
 
-        /*long start = System.currentTimeMillis();
+
+
+        */
+/*
+        long start = System.currentTimeMillis();
         List<Future<Integer>> list = new ArrayList<>();
         for(int i = 1; i < 101; i++) {
             int j = i;
@@ -52,15 +69,17 @@ class ThreadingModelsPerformance {
         for(Future<Integer> f: list) {
             f.get();
         }
-        System.out.println((System.currentTimeMillis() - start) + " ms");*/
+        System.out.println((System.currentTimeMillis() - start) + " ms");
+        *//*
 
-        /*long start = System.currentTimeMillis();
+
+        long start = System.currentTimeMillis();
         List<StructuredTaskScope<Integer>> list = new ArrayList<>();
         for (int i = 1; i < 101; i++)
             list.add(structuredConcurrency(i));
         for(StructuredTaskScope<Integer> scope: list)
             scope.join();
-        System.out.println((System.currentTimeMillis() - start) + " ms");*/
+        System.out.println((System.currentTimeMillis() - start) + " ms");
     }
 
     public static Integer normalThread(int i) {
@@ -191,3 +210,4 @@ class ThreadingModelsPerformance {
     }
 }
 
+*/

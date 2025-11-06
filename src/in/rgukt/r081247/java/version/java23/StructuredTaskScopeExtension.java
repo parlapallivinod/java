@@ -1,3 +1,4 @@
+/*
 package in.rgukt.r081247.java.version.java23;
 
 import java.time.Instant;
@@ -91,3 +92,4 @@ public class StructuredTaskScopeExtension {
 }
 
 
+*/

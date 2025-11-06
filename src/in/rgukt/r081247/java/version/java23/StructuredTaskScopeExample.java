@@ -1,3 +1,4 @@
+/*
 package in.rgukt.r081247.java.version.java23;
 
 import java.util.concurrent.Callable;
@@ -9,15 +10,19 @@ public class StructuredTaskScopeExample {
         try(StructuredTaskScope.ShutdownOnSuccess<Integer> scope = new StructuredTaskScope.ShutdownOnSuccess<Integer>()) {
             Callable<Integer> c1 = () -> {
                 System.out.println(Thread.currentThread());
-                /*if(1 == 1)
-                    throw new RuntimeException("exception1");*/
+                */
+/*if(1 == 1)
+                    throw new RuntimeException("exception1");*//*
+
                 return 1;
 
             };
             Callable<Integer> c2 = () -> {
                 System.out.println(Thread.currentThread());
-                /*if(1 == 1)
-                    throw new RuntimeException("exception2");*/
+                */
+/*if(1 == 1)
+                    throw new RuntimeException("exception2");*//*
+
                 return 2;
             };
 
@@ -38,15 +43,19 @@ public class StructuredTaskScopeExample {
         try(StructuredTaskScope.ShutdownOnFailure scope = new StructuredTaskScope.ShutdownOnFailure()) {
             Callable<Integer> c1 = () -> {
                 System.out.println(Thread.currentThread());
-                /*if(1 == 1)
-                    throw new RuntimeException("exception1");*/
+                */
+/*if(1 == 1)
+                    throw new RuntimeException("exception1");*//*
+
                 return 1;
 
             };
             Callable<Integer> c2 = () -> {
                 System.out.println(Thread.currentThread());
-                /*if(1 == 1)
-                    throw new RuntimeException("exception2");*/
+                */
+/*if(1 == 1)
+                    throw new RuntimeException("exception2");*//*
+
                 return 2;
             };
 
@@ -76,8 +85,10 @@ public class StructuredTaskScopeExample {
             };
             Callable<Integer> c2 = () -> {
                 System.out.println(Thread.currentThread());
-                /*if(1 == 1)
-                    throw new RuntimeException("exception");*/
+                */
+/*if(1 == 1)
+                    throw new RuntimeException("exception");*//*
+
                 return 2;
             };
 
@@ -106,8 +117,9 @@ public class StructuredTaskScopeExample {
     }
 
     public static void main(String[] args) {
-        structuredTaskScopeFailureExample();
+        //structuredTaskScopeFailureExample();
         //structuredTaskScopeSuccessExample();
-        //structuredTaskScopeExample();
+        structuredTaskScopeExample();
     }
 }
+*/
