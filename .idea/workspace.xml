@@ -5,13 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0482bae3-5bfc-4248-83fc-16439df8550d" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/java.iml" beforeDir="false" afterPath="$PROJECT_DIR$/java.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/ScopedValueExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/ScopedValueExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/StructuredTaskScopeExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/StructuredTaskScopeExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/StructuredTaskScopeExtension.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/StructuredTaskScopeExtension.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/ThreadingModelsPerformance.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/in/rgukt/r081247/java/version/java23/ThreadingModelsPerformance.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,6 +51,7 @@
     &quot;Application.CustomStatelessStreamOperator.executor&quot;: &quot;Run&quot;,
     &quot;Application.DecodeWays.executor&quot;: &quot;Run&quot;,
     &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Examples.executor&quot;: &quot;Run&quot;,
     &quot;Application.JumpGame.executor&quot;: &quot;Run&quot;,
     &quot;Application.LongestPalindromicSubstring.executor&quot;: &quot;Run&quot;,
     &quot;Application.Main.executor&quot;: &quot;Run&quot;,
@@ -108,9 +103,22 @@
       <recent name="in.rgukt.r081247.java.concurrency" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.CustomStatelessStreamOperator">
+  <component name="RunManager" selected="Application.Examples">
     <configuration name="CustomStatelessStreamOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="in.rgukt.r081247.java.version.java24.CustomStatelessStreamOperator" />
+      <module name="java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="in.rgukt.r081247.java.version.java24.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Examples" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="in.rgukt.r081247.java.version.java24.Examples" />
       <module name="java" />
       <extension name="coverage">
         <pattern>
@@ -175,34 +183,21 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ThreadingModelsPerformance" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="in.rgukt.r081247.java.version.java23.ThreadingModelsPerformance" />
-      <module name="java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="in.rgukt.r081247.java.version.java23.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <list>
       <item itemvalue="Application.ScopedValueExample" />
+      <item itemvalue="Application.Examples" />
       <item itemvalue="Application.CustomStatelessStreamOperator" />
       <item itemvalue="Application.StreamGatherersDemo" />
       <item itemvalue="Application.StructuredTaskScopeExample" />
       <item itemvalue="Application.StructuredTaskScopeExtension" />
-      <item itemvalue="Application.ThreadingModelsPerformance" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Examples" />
         <item itemvalue="Application.CustomStatelessStreamOperator" />
         <item itemvalue="Application.StreamGatherersDemo" />
         <item itemvalue="Application.StructuredTaskScopeExtension" />
         <item itemvalue="Application.StructuredTaskScopeExample" />
-        <item itemvalue="Application.ThreadingModelsPerformance" />
       </list>
     </recent_temporary>
   </component>
