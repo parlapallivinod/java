@@ -108,4 +108,24 @@ Graphs
     - Transitive Closure
     - Topological Sort
     - Dijikstra Algorithm
-    -
+    - Prim-Jarnik Algorithm
+    - Krushkal's Algorithm
+
+array, ArrayList
+Singly Linked List, Doubly Linked List, Circularly Linked List
+Stack ADT, Queue ADT, Deque ADT
+
+List ADT, ArrayList
+PositionalList ADT, LinkedPositionalList
+
+Heap Data Structure, PriorityQueue ADT, Adaptable Priority Queue
+
+Map ADT, UnsortedTableMap, HashMap ADT, ChainHashMap, ProbeHashMap
+SortedMap ADT, SortedTableMap, TreeMap(AVLTreeMap, RedBlackTreeMap), SkipList
+
+Trie
+
+Graph ADT, EdgeList, AdjacencyList, AdjacencyMap, AdjacencyMatrix
+Disjoint Partitions, UnionFind
+
+
